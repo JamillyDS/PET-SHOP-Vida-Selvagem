@@ -1,0 +1,74 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #222;
+  color: white;
+  position: relative;
+}
+
+/* Estilo do botão (escondido no desktop) */
+.hamburguer {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburguer span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+/* Animação para virar um "X" quando ativo */
+.hamburguer.ativo span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+.hamburguer.ativo span:nth-child(2) {
+  opacity: 0;
+}
+.hamburguer.ativo span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -6px);
+}
+
+/* Links no Desktop */
+.menu-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Responsividade (Telas menores que 768px) */
+@media (max-width: 768px) {
+  .hamburguer {
+    display: flex;
+  }
+
+  .menu-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    padding: 1rem 2rem;
+  }
+
+  .menu-links.aberto {
+    display: flex;
+  }
+}

@@ -7,7 +7,6 @@
 * **React** 
 * **HTML** 
 * **JavaScript** 
-* **TailwindCSS** 
 * **Node js**
 
 ## 
