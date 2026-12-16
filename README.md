@@ -1,4 +1,4 @@
-<h1 align="center">Shop Pet Hot </h1>
+<h1 align="center">PetDaow Shop</h1>
 
 ### Site _Fictício_ de uma Pet Shop.
 

@@ -2,20 +2,24 @@ import { useEffect, useState } from "react";
 
 const SLIDES = [
   {
-    titulo: "titulo 1",
-    imagem: "/img",
+    imagem: "../images/gatos.png",
+    src: "https",
+    btnMenssage: "Titulo 1",
   },
   {
-    titulo: "titulo 2",
-    imagem: "/img",
+    imagem: "../images/cachorros.png",
+    src: "https",
+    btnMenssage: "Titulo 2",
   },
   {
-    titulo: "titulo 3",
     imagem: "/img",
+    src: "https",
+    btnMenssage: "Titulo 3",
   },
   {
-    titulo: "titulo 4",
     imagem: "/img",
+    src: "https",
+    btnMenssage: "Titulo 4",
   },
 ];
 
@@ -38,7 +42,7 @@ function Hero() {
         backgroundImage: `url(${slideAtual.imagem})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
-        minHeight: "400px",
+        minHeight: "500px",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -50,25 +54,29 @@ function Hero() {
 
         return (
           <div
-            key={slide.titulo}
+            key={slide.src}
             style={{
-              marginTop: '4em', 
-              height: '486px',
+              width: "100vw",
+              marginTop: "4em",
+              height: "406px",
               position: "absolute",
               inset: 0,
-              backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(${slide.imagem})`,
+              // backgroundImage: `url(${slide.imagem})`,
               backgroundSize: "cover",
               backgroundPosition: "center",
-              opacity: ativo ? 1 : 0,
+              opacity: ativo ? 1 : 0, 
               transition: "opacity 0.8s ease-in-out",
               pointerEvents: "none",
+              zIndex: "0",
+              padding: "1em",
             }}
           />
         );
       })}
-      <h1 style={{ position: "relative", zIndex: 1 }}>
-        {SLIDES[indice].titulo}
-      </h1>
+
+      <a href={SLIDES[indice].src}>
+        <button>{SLIDES[indice].btnMenssage}</button>
+      </a>
     </div>
   );
 }

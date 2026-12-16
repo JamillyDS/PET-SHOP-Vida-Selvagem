@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 import Hero from "./components/Hero";
+import Servicos from "./components/Servicos";
 
 function App() {
   const [aberto, setAberto] = useState(false);
@@ -44,6 +45,7 @@ function App() {
       </header>
 
       <Hero />
+      <Servicos />
     </div>
   );
 }
